@@ -3,6 +3,7 @@ Bước 1: Truy cập vào Cài đặt Biến môi trường trên Vercel
 Chọn dự án (Project) mà bạn vừa triển khai.
 Chuyển sang tab Settings (Cài đặt) ở thanh menu trên cùng.
 Nhìn sang menu bên trái, chọn Environment Variables (Biến môi trường).
+
 Bước 2: Thêm từng biến (Key - Value)
 Tại mục này, bạn sẽ thấy 2 ô nhập liệu chính: Key (Tên biến) và Value (Giá trị). Copy từng cặp Key - Value giống như lúc bạn cấu hình trên máy để dán vào đây:
 Google Service Account Email:
@@ -26,6 +27,7 @@ Key: SMTP_PASSWORD
 Value: mat-khau-ung-dung-cua-ban (Đây là Mật khẩu ứng dụng 16 ký tự của Google, không phải mật khẩu đăng nhập email mặc định).
 Click Save.
 (Nếu ứng dụng của bạn có tích hợp Gemini AI thì nhớ thêm cả NEXT_PUBLIC_GEMINI_API_KEY nhé)
+
 Bước 3: Triển khai lại (Redeploy) để áp dụng
 Các biến môi trường chỉ có tác dụng trong quá trình Build. Do đó, sau khi nhập xong toàn bộ các biến, bạn phải yêu cầu Vercel Build lại ứng dụng:
 Trở lại tab Deployments (làm từ thanh menu ngang trên cùng của Vercel).
